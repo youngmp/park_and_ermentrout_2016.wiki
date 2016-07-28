@@ -1,0 +1,1 @@
+Code last checked on Python 2.7.6, matplotlib 1.3.1, numpy 1.8.2, and scipy 0.13.3. Ubuntu 14.04 LTS x64.
